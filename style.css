@@ -1,0 +1,112 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family: Arial, sans-serif;
+background: #eef3f8;
+min-height:100vh;
+text-align:center;
+color:black;
+}
+
+/* Portal Header */
+.portal-title{
+    position: absolute;
+    top: 20px;
+    width: 100%;
+    text-align: center;
+    font-size: 32px;
+    font-weight: bold;
+    color: black;
+}
+.card button{
+background:#2d6cdf;
+color:white;
+border:none;
+padding:8px 18px;
+border-radius:5px;
+cursor:pointer;
+}
+
+
+/* title */
+h1{
+margin-top:40px;
+}
+
+.subtitle{
+margin-bottom:40px;
+}
+
+/* container */
+.container{
+display:grid;
+grid-template-columns: repeat(3, 260px);
+gap:30px;
+justify-content:center;
+}
+
+/* card */
+.card{
+background:white;
+color:black;
+padding:20px;
+border-radius:10px;
+box-shadow:0 8px 20px rgba(0,0,0,0.2);
+text-align:center;
+}
+
+/* FIX IMAGE SIZE */
+.card img{
+width:150px;
+height:120px;
+object-fit:cover;
+border-radius:8px;
+display:block;
+margin:auto;
+}
+
+.vote-section{
+display:flex;
+align-items:center;
+gap:15px;
+justify-content:center;
+margin-top:15px;
+}
+
+/* radio */
+.card input{
+margin:10px 0;
+}
+
+/* button */
+.card button{
+background:#667eea;
+color:white;
+border:none;
+padding:8px 20px;
+border-radius:5px;
+cursor:pointer;
+}
+
+.card button:hover{
+background:#4f5fd6;
+}
+
+.submit-btn{
+margin-top:30px;
+padding:12px 30px;
+font-size:18px;
+background:#4CAF50;
+color:white;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+
+.submit-btn:hover{
+background:#45a049;
+}

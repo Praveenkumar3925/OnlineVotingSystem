@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Vote for Candidate</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Online Voting Portal</h1><br>
+<p class="subtitle">Select your preferred candidate</p>
+
+<form action="VoteServlet" method="post">
+
+<div class="container">
+
+<div class="card">
+<img src="images/candidate1.jpeg"><br>
+<h3>Narendra Modi</h3><br>
+<p>Bharatiya Janata Party</p><br>
+
+<input type="radio" name="candidate" value="1" required>
+
+</div>
+
+<div class="card">
+<img src="images/candidate2.jpeg"><br>
+<h3>Rahul Gandhi</h3><br>
+<p>Congress Party</p><br>
+
+<input type="radio" name="candidate" value="2">
+
+</div>
+
+<div class="card">
+<img src="images/candidate3.jpeg"><br>
+<h3>Arvind Kejriwal</h3><br>
+<p>Aam Aadmi Party</p><br>
+
+<input type="radio" name="candidate" value="3">
+
+</div>
+
+</div>
+
+<br><br>
+
+<button type="submit" class="submit-btn">Submit Vote</button>
+
+</form>
+
+</body>
+</html>
